@@ -4,7 +4,7 @@
 
 # Sell a Comb to a Bald Man in One Line
 
-Entry for the make.fun bounty **"Sell a Comb to a Bald Man in One Line"** (`u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da`). The bounty asks for one sales line, 1–199 characters, a single line, selling something absurd to the person who needs it least — a comb to a bald man — with the humour coming from the mismatch.
+Entry for the make.fun bounty **"Sell a Comb to a Bald Man in One Line"** (`u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da`). The joke lands by treating a future head of hair as a certainty worth preparing for today, which turns a useless purchase into an act of optimism.
 
 ## The entry (130 characters)
 

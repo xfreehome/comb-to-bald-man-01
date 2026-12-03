@@ -2,6 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
+  // Pitch angle: the sale is a bargain today, and the comb is insurance for the hair's comeback day.
   "Sir, this comb is only $5 - buy it now while it's on sale, because the day your hair comes back, you'll want the good one waiting.";
 
 // Validate the entry: non-empty, at most 199 characters, single line.
